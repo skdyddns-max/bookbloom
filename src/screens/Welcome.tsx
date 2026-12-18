@@ -8,7 +8,7 @@ export function Welcome({ onStart, onSkip }: { onStart: () => void; onSkip: () =
   return (
     <div className="welcome">
       <div className="welcome-inner">
-        <p className="hero-eyebrow">GYEOL</p>
+        <p className="hero-eyebrow">BOOKVIBE</p>
         <h1 className="welcome-title">
           한 줄씩 쌓이면,<br />나의 결이 됩니다
         </h1>

@@ -117,7 +117,7 @@ export function runWeeklyReminder(data: AppData, today: string) {
       review.quotes > 0 ? `밑줄 ${review.quotes}개` : '',
     ].filter(Boolean).join(' · ')
     new Notification('지난 주 독서를 되돌아볼까요?', {
-      body: bits ? `${bits} — 결에서 이번 주도 한 쪽부터` : '결에서 지난 주를 돌아보세요',
+      body: bits ? `${bits} — 북바이브에서 이번 주도 한 쪽부터` : '북바이브에서 지난 주를 돌아보세요',
       icon: './icon-192.png',
       badge: './icon-192.png',
       tag: 'gyeol-weekly',

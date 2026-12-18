@@ -26,7 +26,7 @@ function PersonaCard() {
     })
     const a = document.createElement('a')
     a.href = url
-    a.download = `결-리딩페르소나.png`
+    a.download = `북바이브-리딩페르소나.png`
     a.click()
   }
 

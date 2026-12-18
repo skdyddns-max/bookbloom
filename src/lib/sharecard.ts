@@ -142,7 +142,7 @@ export function makeShareCard(book: Book): string {
 
   ctx.font = font(700, 40)
   ctx.fillStyle = GREEN
-  ctx.fillText('🌱 결', W / 2, H - 78)
+  ctx.fillText('🌱 북바이브', W / 2, H - 78)
   ctx.font = font(400, 26)
   ctx.fillStyle = '#9a9a9a'
   ctx.fillText('skdyddns-max.github.io/bookbloom', W / 2, H - 42)
@@ -225,7 +225,7 @@ export function makeYearCard(s: YearSummary): string {
 
   ctx.font = font(700, 40)
   ctx.fillStyle = GREEN
-  ctx.fillText('🌱 결', W / 2, H - 78)
+  ctx.fillText('🌱 북바이브', W / 2, H - 78)
   ctx.font = font(400, 26)
   ctx.fillStyle = '#9a9a9a'
   ctx.fillText('skdyddns-max.github.io/bookbloom', W / 2, H - 42)
@@ -357,7 +357,7 @@ export function makePersonaCard(p: PersonaCardData): string {
   // 푸터
   ctx.font = sans(700, 38)
   ctx.fillStyle = '#4E9C6F'
-  ctx.fillText('🌱 결', W / 2, H - 78)
+  ctx.fillText('🌱 북바이브', W / 2, H - 78)
   ctx.font = sans(400, 26)
   ctx.fillStyle = '#9a9a9a'
   ctx.fillText('skdyddns-max.github.io/bookbloom', W / 2, H - 42)
@@ -460,7 +460,7 @@ export function makeMonthlyCard(r: MonthReview): string {
 
   ctx.font = sans(700, 34)
   ctx.fillStyle = '#6DBE8A'
-  ctx.fillText('🌱 결', W / 2, H - 78)
+  ctx.fillText('🌱 북바이브', W / 2, H - 78)
   ctx.font = sans(400, 26)
   ctx.fillStyle = 'rgba(247,244,236,0.45)'
   ctx.fillText('skdyddns-max.github.io/bookbloom', W / 2, H - 42)
@@ -520,7 +520,7 @@ export function makeWeeklyCard(range: string, items: WeeklyItem[]): string {
   ctx.textAlign = 'center'
   ctx.font = sans(700, 32)
   ctx.fillStyle = '#4E9C6F'
-  ctx.fillText('🌱 결', W / 2, H - 66)
+  ctx.fillText('🌱 북바이브', W / 2, H - 66)
   ctx.font = sans(400, 24)
   ctx.fillStyle = '#9a9a9a'
   ctx.fillText('skdyddns-max.github.io/bookbloom', W / 2, H - 34)
@@ -554,7 +554,7 @@ export function makeChallengeCard(c: {
   ctx.fillStyle = 'rgba(247,244,236,0.7)'
   ctx.save()
   ctx.letterSpacing = '10px'
-  ctx.fillText('결 챌린지 완주', W / 2, 200)
+  ctx.fillText('북바이브 챌린지 완주', W / 2, 200)
   ctx.restore()
 
   ctx.font = '150px "Apple Color Emoji", sans-serif'
@@ -591,7 +591,7 @@ export function makeChallengeCard(c: {
 
   ctx.font = sans(700, 34)
   ctx.fillStyle = '#6DBE8A'
-  ctx.fillText('🌱 결', W / 2, H - 78)
+  ctx.fillText('🌱 북바이브', W / 2, H - 78)
   ctx.font = sans(400, 26)
   ctx.fillStyle = 'rgba(247,244,236,0.45)'
   ctx.fillText('skdyddns-max.github.io/bookbloom', W / 2, H - 42)
@@ -728,7 +728,7 @@ export function makeQuoteCard(
     ctx.fillStyle = '#A79E8D'
     ctx.save()
     ctx.letterSpacing = '8px'
-    ctx.fillText('GYEOL', W / 2, 150)
+    ctx.fillText('BOOKVIBE', W / 2, 150)
     ctx.restore()
 
     ctx.font = paper(800, size + 4)
@@ -751,7 +751,7 @@ export function makeQuoteCard(
     ctx.fillText(`${book.author ? book.author + ' ' : ''}『${book.title}』`, W / 2, y + 66)
     ctx.font = sans(800, 28)
     ctx.fillStyle = '#4E9C6F'
-    ctx.fillText('🌱 결 · skdyddns-max.github.io/bookbloom', W / 2, H - 70)
+    ctx.fillText('🌱 북바이브 · skdyddns-max.github.io/bookbloom', W / 2, H - 70)
     return canvas.toDataURL('image/png')
   }
 
@@ -804,7 +804,7 @@ export function makeQuoteCard(
     ctx.fillText(`${book.author ? book.author + ' ' : ''}『${book.title}』`, W / 2, y + 40)
     ctx.font = sans(800, 27)
     ctx.fillStyle = '#4E9C6F'
-    ctx.fillText('🌱 결', W / 2, y + 88)
+    ctx.fillText('🌱 북바이브', W / 2, y + 88)
     return canvas.toDataURL('image/png')
   }
 
@@ -841,7 +841,7 @@ export function makeQuoteCard(
   }
   ctx.font = sans(700, 28)
   ctx.fillStyle = '#6DBE8A'
-  ctx.fillText('🌱 결', W / 2, H - 72)
+  ctx.fillText('🌱 북바이브', W / 2, H - 72)
   ctx.font = sans(400, 24)
   ctx.fillStyle = 'rgba(247,244,236,0.45)'
   ctx.fillText('skdyddns-max.github.io/bookbloom', W / 2, H - 40)

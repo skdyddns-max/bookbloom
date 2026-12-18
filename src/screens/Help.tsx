@@ -10,7 +10,7 @@ interface Section {
 const SECTIONS: Section[] = [
   {
     icon: '🌱',
-    title: '결은 어떤 앱인가요?',
+    title: '북바이브는 어떤 앱인가요?',
     body: [
       '읽은 책과 문장, 매일의 한 쪽을 조용히 쌓아가는 독서 기록 공간이에요.',
       '가입도 로그인도 없어요. 기록은 이 기기(브라우저)에 저장돼요.',
@@ -69,9 +69,9 @@ const SECTIONS: Section[] = [
   },
   {
     icon: '🌾',
-    title: '결 챌린지',
+    title: '북바이브 챌린지',
     body: [
-      '“모임” 탭 위쪽에 결이 매달 여는 챌린지가 있어요. 방 없이 누구나 참여해요.',
+      '“모임” 탭 위쪽에 북바이브가 매달 여는 챌린지가 있어요. 방 없이 누구나 참여해요.',
       '진도는 내 기록에서 자동으로 채워져요(함께읽기 책·문장 수·완독 수 등).',
       '“완주 리더보드”에서 함께하는 사람들의 진도를 볼 수 있어요.',
       '완주하면 축하 카드와 뱃지가 남아요. 홈에서도 이달의 챌린지를 볼 수 있어요.',
@@ -79,9 +79,9 @@ const SECTIONS: Section[] = [
   },
   {
     icon: '🕯️',
-    title: '결 사서 (AI 추천)',
+    title: '북바이브 사서 (AI 추천)',
     body: [
-      '“서재” 탭 아래쪽에 결 사서가 있어요.',
+      '“서재” 탭 아래쪽에 북바이브 사서가 있어요.',
       '“다음 책 추천받기”를 누르면 내 완독 책·별점·성향을 읽고 3권을 골라드려요.',
       '“사서에게 질문하기”로 요즘 기분에 맞는 책 같은 고민도 나눌 수 있어요.',
       '사서 상담은 하루 5회까지예요. 천천히, 필요할 때 찾아주세요.',
@@ -162,7 +162,7 @@ export function Help({ onBack }: { onBack: () => void }) {
       </header>
 
       <div className="card help-intro">
-        <p className="serif help-intro-title">결, 이렇게 쓰면 돼요</p>
+        <p className="serif help-intro-title">북바이브, 이렇게 쓰면 돼요</p>
         <p className="muted small">
           궁금한 항목을 눌러 펼쳐 보세요. 천천히 하나씩 익혀도 충분해요.
         </p>
@@ -175,7 +175,7 @@ export function Help({ onBack }: { onBack: () => void }) {
       </div>
 
       <a className="btn btn-kakao help-openchat" href={OPEN_CHAT_URL} target="_blank" rel="noreferrer">
-        💬 더 궁금하면 결 오픈채팅에 물어보세요
+        💬 더 궁금하면 북바이브 오픈채팅에 물어보세요
       </a>
     </div>
   )

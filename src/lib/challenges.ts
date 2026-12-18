@@ -198,7 +198,7 @@ export function challengeBadges(): Badge[] {
       key: `ch-${id}`,
       icon: r.emoji,
       title: r.label,
-      desc: `결 챌린지 완주 · ${r.date}`,
+      desc: `북바이브 챌린지 완주 · ${r.date}`,
       earned: true,
     }))
 }

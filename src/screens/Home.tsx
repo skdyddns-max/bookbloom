@@ -62,7 +62,7 @@ function HomeChallenge({ onOpenGroup }: { onOpenGroup: () => void }) {
     <section className="home-challenge" onClick={onOpenGroup} role="button" tabIndex={0}
       onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && onOpenGroup()}>
       <div className="home-challenge-top">
-        <span className="home-challenge-eyebrow">이달의 결 챌린지</span>
+        <span className="home-challenge-eyebrow">이달의 북바이브 챌린지</span>
         {count !== null && count > 0 && <span className="home-challenge-count">{count}명 참여</span>}
       </div>
       <div className="home-challenge-main">
@@ -95,11 +95,11 @@ function WeeklyReview() {
     await ensureCardFonts()
     const items = review.items.length
       ? review.items
-      : [{ quote: `${review.daysRead}일 기록 · ${review.pages}쪽을 읽은 한 주`, title: '결' }]
+      : [{ quote: `${review.daysRead}일 기록 · ${review.pages}쪽을 읽은 한 주`, title: '북바이브' }]
     const url = makeWeeklyCard(review.range, items)
     const a = document.createElement('a')
     a.href = url
-    a.download = '결-지난주-되돌아보기.png'
+    a.download = '북바이브-지난주-되돌아보기.png'
     a.click()
   }
 
@@ -149,7 +149,7 @@ function WeeklyUnderline({ weekStart, weekEnd }: { weekStart: string; weekEnd: s
     const url = makeWeeklyCard(range, items)
     const a = document.createElement('a')
     a.href = url
-    a.download = '결-이번주밑줄.png'
+    a.download = '북바이브-이번주밑줄.png'
     a.click()
   }
 
@@ -283,7 +283,7 @@ export function Home({
     <div className="screen screen-hero">
       <header className="hero">
         <div className="hero-topline">
-          <p className="hero-eyebrow">GYEOL</p>
+          <p className="hero-eyebrow">BOOKVIBE</p>
           <p className="hero-greeting">
             {streak === 0 ? '오늘 한 쪽부터, 다시' : '오늘도 한 쪽, 결이 쌓여요'}
           </p>

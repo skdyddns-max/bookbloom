@@ -30,7 +30,7 @@ export function PublicShelfView({ slug }: { slug: string }) {
       <div className="screen shelf-screen">
         <div className="card empty-card shelf-notfound">
           <p>이 주소의 서재를 찾지 못했어요.<br />링크가 바뀌었거나 비공개로 전환됐을 수 있어요.</p>
-          <a className="btn btn-green" href="./">결 시작하기</a>
+          <a className="btn btn-green" href="./">북바이브 시작하기</a>
         </div>
       </div>
     )
@@ -42,7 +42,7 @@ export function PublicShelfView({ slug }: { slug: string }) {
   return (
     <div className="screen shelf-screen">
       <header className="shelf-hero">
-        <p className="hero-eyebrow">GYEOL</p>
+        <p className="hero-eyebrow">BOOKVIBE</p>
         <h1 className="shelf-title serif">{name}의 서재</h1>
         {d.persona && (
           <p className="shelf-persona">
@@ -99,7 +99,7 @@ export function PublicShelfView({ slug }: { slug: string }) {
       <div className="card shelf-cta">
         <p className="serif shelf-cta-title">나의 결도 쌓아볼까요?</p>
         <p className="muted small">가입 없이 바로, 한 줄씩 쌓는 독서 기록</p>
-        <a className="btn btn-green" href="./">🌱 결 시작하기</a>
+        <a className="btn btn-green" href="./">🌱 북바이브 시작하기</a>
       </div>
     </div>
   )

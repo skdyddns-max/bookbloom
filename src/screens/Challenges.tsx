@@ -54,7 +54,7 @@ function ChallengeCard({ c }: { c: Challenge }) {
     const url = makeChallengeCard({ emoji: c.emoji, title: c.title, cheer: c.cheer, valueLabel })
     const a = document.createElement('a')
     a.href = url
-    a.download = '결-챌린지-완주.png'
+    a.download = '북바이브-챌린지-완주.png'
     a.click()
   }
 
@@ -131,7 +131,7 @@ export function ChallengeSection() {
   return (
     <section className="challenge-section">
       <div className="section-title-row">
-        <h2>결 챌린지</h2>
+        <h2>북바이브 챌린지</h2>
         <span className="muted small">함께 읽는 이달의 결</span>
       </div>
       {list.map((c) => (

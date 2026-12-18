@@ -46,7 +46,7 @@ function LibrarianCard() {
       <div className="libra-head">
         <span className="libra-mark">🕯️</span>
         <div>
-          <h2>결 사서</h2>
+          <h2>북바이브 사서</h2>
           <p className="muted small">내 서재를 아는 사서가 다음 책을 골라드려요 · 오늘 {usesLeft()}회 남음</p>
         </div>
       </div>

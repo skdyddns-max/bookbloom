@@ -291,7 +291,7 @@ export function Settings({ onOpenHelp }: { onOpenHelp: () => void }) {
         <span className="help-entry-icon">📖</span>
         <span className="help-entry-text">
           <b>사용 방법 · 도움말</b>
-          <span className="muted small">결을 쓰는 법을 한눈에 살펴보세요</span>
+          <span className="muted small">북바이브를 쓰는 법을 한눈에 살펴보세요</span>
         </span>
         <span className="help-entry-arrow">›</span>
       </button>
@@ -323,7 +323,7 @@ export function Settings({ onOpenHelp }: { onOpenHelp: () => void }) {
       <section className="card">
         <h2>커뮤니티</h2>
         <p className="muted small">
-          오늘의 한 문장, 완독 인증이 오가는 결 오픈채팅방이 있어요. 함께 읽는 이웃을 만나보세요.
+          오늘의 한 문장, 완독 인증이 오가는 북바이브 오픈채팅방이 있어요. 함께 읽는 이웃을 만나보세요.
         </p>
         <a className="btn btn-kakao" href={OPEN_CHAT_URL} target="_blank" rel="noreferrer">
           💬 카카오 오픈채팅 참여하기
@@ -366,7 +366,7 @@ export function Settings({ onOpenHelp }: { onOpenHelp: () => void }) {
       </section>
 
       <p className="muted small center">
-        결 v0.34 · 한 줄씩, 나의 결이 쌓여요 🌱
+        북바이브 v0.35 · 한 줄씩, 나의 결이 쌓여요 🌱
       </p>
     </div>
   )
