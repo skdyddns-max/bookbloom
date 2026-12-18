@@ -45,7 +45,7 @@
 — 용디쌤
 
 **써보기**: https://skdyddns-max.github.io/bookbloom/
-**같이 읽기 오픈채팅**: https://open.kakao.com/o/gd4EllDi
+**같이 읽기 오픈채팅**: https://open.kakao.com/o/gfhqgLDi
 
 ---
 

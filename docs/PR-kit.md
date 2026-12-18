@@ -1,7 +1,7 @@
 # 북블룸 PR 킷 v1 (2026-07-10)
 
 앱: https://skdyddns-max.github.io/bookbloom/
-오픈채팅: https://open.kakao.com/o/gd4EllDi (⚠️ 끝의 i까지 복사)
+오픈채팅: https://open.kakao.com/o/gfhqgLDi (⚠️ 끝의 i까지 복사)
 앱 모임 코드: 25AZUN (방 "북블룸 함께읽기", 호스트=북블룸)
 소개 블로그: https://blog.naver.com/naryong-/224342976168
 이미지 에셋: `~/projects/naver-blog-pipeline/queue/2026-07-11-bookbloom-intro/스크린샷-{홈,통계,모임}.png` (앱 문장카드·완독카드도 활용 가능)
@@ -68,7 +68,7 @@
 
 > 독서 기록, 올해는 흐지부지 안 되게 같이 해요 📚
 > 책 제목만 검색하면 자동 기록되는 무료 앱 + 매일 한 문장 나누는 오픈채팅방.
-> 💬 https://open.kakao.com/o/gd4EllDi
+> 💬 https://open.kakao.com/o/gfhqgLDi
 
 ## 8. 커뮤니티(카페·밴드)용 긴 소개글
 
@@ -84,7 +84,7 @@
 >
 > 가입·설치·결제 전부 없습니다. 링크 누르면 바로 시작:
 > https://skdyddns-max.github.io/bookbloom/
-> 같이 읽는 오픈채팅방: https://open.kakao.com/o/gd4EllDi
+> 같이 읽는 오픈채팅방: https://open.kakao.com/o/gfhqgLDi
 > 피드백 주시면 바로 반영합니다. (실제로 매주 업데이트 중이에요)
 
 ## 9. FAQ (질문 받으면 복붙)
